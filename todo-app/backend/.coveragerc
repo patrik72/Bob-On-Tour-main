@@ -1,0 +1,18 @@
+[run]
+# Coverage configuration
+source = .
+omit = 
+    */venv/*
+    */virtualenv/*
+    test_*.py
+    */__pycache__/*
+    */site-packages/*
+
+[report]
+# Reporting options
+precision = 2
+show_missing = True
+skip_covered = False
+
+[html]
+directory = htmlcov
